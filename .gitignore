@@ -1,0 +1,31 @@
+# Python и локальные окружения
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Локальные настройки и данные
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secrets.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
